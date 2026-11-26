@@ -1,4 +1,4 @@
-# AdaptiveAI
+<!-- # AdaptiveAI
 
 > **A next-generation adaptive intelligence engine for secure, evolving, and self-defensive systems.**  
 > **(Một nền tảng trí tuệ thích nghi thế hệ mới cho các hệ thống an toàn, tự tiến hóa và tự phòng thủ.)**
@@ -107,6 +107,74 @@ No extensive experience required. Just a shared vision.
 # Block Badges
 <p align="center">
   <!-- Build -->
+  <!-- <a href="https://github.com/YOUR_USERNAME/YOUR_REPO/actions">
+    <img src="https://img.shields.io/github/actions/workflow/status/YOUR_USERNAME/YOUR_REPO/cmake.yml?branch=main" alt="Build Status" />
+  </a>
+  <!-- Issues -->
+
+> Made with conviction — Not for profit, but for meaning.
+
+<!-- **Adaptive Intelligence Circle** — 3/2026 -->
+
+# AdaptiveAI
+
+**Experimental adaptive intelligence components within the Adaptive Intelligence Circle ecosystem.**
+
+> This is research and engineering exploration.  
+> It is not a claim of production readiness or complete self-defense capability.
+
+**Status:** Active experimental development (updated November 2026)  
+**Parent:** Adaptive Intelligence Circle  
+**Relation:** Supports broader Ethical Kernel and adaptive systems work; secondary to Parallel TestNet Phase 0 learning.
+
+<!-- <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/78081719-1c46-4c2f-9e29-9cfd101e6972" /> -->
+
+<p align="center">
+  <img src="assets/AdaptiveAI.jpg" alt="AIC Logo" width="1024" length = "1024"/>
+</p>
+
+---
+
+## Purpose
+
+AdaptiveAI explores mechanisms for:
+- Context-sensitive adaptation
+- Introspective behavioral adjustment
+- Controlled evolution of strategies under constraints
+- Defensive and anomaly-aware patterns
+
+It prioritizes safety properties, inspectability, and human-aligned limits over raw performance.
+
+---
+
+## Current Status (November 2026)
+
+- Core ideas and several subsystems remain under active exploration and refinement.
+- No claim is made that the system is complete, fully stable, or ready for high-stakes deployment.
+- Progress is evaluated against ethical and under-claim standards of the wider AIC organization.
+- Work here should remain consistent with lessons emerging from Parallel TestNet Phase 0.
+
+---
+
+## What this is not
+
+- A finished adaptive engine
+- A guarantee of self-defense or correct evolution in all environments
+- A replacement for careful human oversight in important decisions 
+
+## License 
+**GNU General Public License v3.0 (see LICENSE)**.Additional notes on ethical use may appear in **supplement_license.md** and related policy documents.
+
+## Contributing 
+See [Contributing.md]. We welcome careful contributions that improve clarity of questions, risks, and boundaries.
+
+We do not seek rapid expansion, user growth, or productionization pressure in this repository.
+
+---- 
+
+# Block Badges
+<p align="center">
+  <!-- Build -->
   <a href="https://github.com/YOUR_USERNAME/YOUR_REPO/actions">
     <img src="https://img.shields.io/github/actions/workflow/status/YOUR_USERNAME/YOUR_REPO/cmake.yml?branch=main" alt="Build Status" />
   </a>
@@ -129,9 +197,3 @@ No extensive experience required. Just a shared vision.
     <img src="https://img.shields.io/badge/docs-available-brightgreen" alt="Documentation" />
   </a>
 </p>
-
---- 
-
-> Made with conviction — Not for profit, but for meaning.
-
-**Adaptive Intelligence Circle** — 3/2026
